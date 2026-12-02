@@ -1,0 +1,11 @@
+{
+  "item.nuitnoire.flashlight": "Flashlight",
+  "item.nuitnoire.bandage": "Bandage",
+  "item.nuitnoire.stalker_spawn_egg": "Stalker Spawn Egg",
+  "entity.nuitnoire.stalker": "Stalker",
+  "message.nuitnoire.bleeding": "You are bleeding...",
+  "message.nuitnoire.bleed_stopped": "The bleeding stops.",
+  "message.nuitnoire.bandaged": "You bandage your wound.",
+  "message.nuitnoire.thirsty": "You are thirsty...",
+  "message.nuitnoire.cold": "You are cold..."
+}

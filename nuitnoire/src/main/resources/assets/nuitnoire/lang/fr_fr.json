@@ -1,0 +1,11 @@
+{
+  "item.nuitnoire.flashlight": "Lampe torche",
+  "item.nuitnoire.bandage": "Bandage",
+  "item.nuitnoire.stalker_spawn_egg": "Oeuf d'apparition de Stalker",
+  "entity.nuitnoire.stalker": "Stalker",
+  "message.nuitnoire.bleeding": "Vous saignez...",
+  "message.nuitnoire.bleed_stopped": "Le saignement s'arrête.",
+  "message.nuitnoire.bandaged": "Vous bandez votre blessure.",
+  "message.nuitnoire.thirsty": "Vous avez soif...",
+  "message.nuitnoire.cold": "Vous avez froid..."
+}
